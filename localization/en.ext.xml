@@ -69,7 +69,7 @@
     <Zero>Zero</Zero>
   </CheckActions>
   <CheckComponent>
-    <StiAllowHtmlTagsInTextCheckLong>HTML tags are used in the text. But the AllowHtmlTags property is set to false. The content of the {0} component will be printed incorrectly.</StiAllowHtmlTagsInTextCheckLong>
+    <StiAllowHtmlTagsInTextCheckLong>HTML tags are used in the text. But the AllowHtmlTags property is set to false. The content of the '{0}' component will be printed incorrectly.</StiAllowHtmlTagsInTextCheckLong>
     <StiAllowHtmlTagsInTextCheckShort>The AllowHtmlTags property is not set</StiAllowHtmlTagsInTextCheckShort>
     <StiCanBreakComponentInContainerCheckLong>The CanBreak property of the '{0}' container is set to false. Some nested components have the CanBreak property set to true.</StiCanBreakComponentInContainerCheckLong>
     <StiCanBreakComponentInContainerCheckShort>The CanBreak property of the container is set to false</StiCanBreakComponentInContainerCheckShort>
@@ -86,7 +86,7 @@
     <StiColumnsWidthGreaterPageWidthCheckShort>The total column width is greater than page width</StiColumnsWidthGreaterPageWidthCheckShort>
     <StiComponentBoundsAreOutOfBandLong>The '{0}' component is completely or partially outside the band. This component will not be printed correctly. But, in some cases, such a position of the component is acceptable. Also it may cause some problems with exporting a report to other formats.</StiComponentBoundsAreOutOfBandLong>
     <StiComponentBoundsAreOutOfBandShort>The component is partially outside the band</StiComponentBoundsAreOutOfBandShort>
-    <StiComponentExpressionCheckLong>Expression in {0} property of '{1}' can't be evaluated.</StiComponentExpressionCheckLong>
+    <StiComponentExpressionCheckLong>Expression in '{0}' property of '{1}' can't be evaluated.</StiComponentExpressionCheckLong>
     <StiComponentExpressionCheckShort>Expression can't be evaluated</StiComponentExpressionCheckShort>
     <StiComponentNameIsSystemVariableCheckLong>The component name '{0}' conflicts with a system variable name. Expressions using this system variable will not function correctly, as the reference will be replaced by the component reference.</StiComponentNameIsSystemVariableCheckLong>
     <StiComponentNameIsSystemVariableCheckShort>The component name conflicts with a system variable name</StiComponentNameIsSystemVariableCheckShort>
@@ -111,7 +111,7 @@
     <StiEventsAtInterpretationCheckShort>Events in Interpretation</StiEventsAtInterpretationCheckShort>
     <StiExpressionElementCheckLong>The expression '{0}' in the '{1}' component works incorrectly. The following message was received from the parser: '{2}'.</StiExpressionElementCheckLong>
     <StiExpressionElementCheckShort>An expression works incorrectly</StiExpressionElementCheckShort>
-    <StiFilterAfterLoadingCheckLong>The '{0}' data band filters the rows of the '{1}' data source by the '{2}' variable after all rows are loaded from the database. For a large table, filter in the query instead: add a condition with the @{2} parameter to the query and allow the variable to be used as a SQL parameter.</StiFilterAfterLoadingCheckLong>
+    <StiFilterAfterLoadingCheckLong>The '{0}' data band filters the rows of the '{1}' data source by the '{2}' variable after all rows are loaded from the database. For a large table, filter in the query instead: add a condition with the '@{2}' parameter to the query and allow the variable to be used as a SQL parameter.</StiFilterAfterLoadingCheckLong>
     <StiFilterAfterLoadingCheckShort>Rows are filtered after loading</StiFilterAfterLoadingCheckShort>
     <StiFilterCircularDependencyElementCheckLong>The circular dependency of the filter is found at the element '{0}'. Please check the 'Parent Key' property of the '{0}' element!</StiFilterCircularDependencyElementCheckLong>
     <StiFilterCircularDependencyElementCheckShort>Circular filter dependency</StiFilterCircularDependencyElementCheckShort>
@@ -119,11 +119,11 @@
     <StiFilterColumnNotFoundCheckShort>The filter column is not found</StiFilterColumnNotFoundCheckShort>
     <StiFilterValueCheckLong>A filter value of '{0}' is not specified. This filter can't be processed.</StiFilterValueCheckLong>
     <StiFilterValueCheckShort>A filter Value is not specified</StiFilterValueCheckShort>
-    <StiFilterValueTypeCheckLong>A filter of the '{0}' component compares with the '{1}' value, which is not a {2} value. The filter compares with a default value instead (0, the current date or false), so the band shows other rows.</StiFilterValueTypeCheckLong>
+    <StiFilterValueTypeCheckLong>A filter of the '{0}' component compares with the '{1}' value, which is not a '{2}' value. The filter compares with a default value instead (0, the current date or false), so the band shows other rows.</StiFilterValueTypeCheckLong>
     <StiFilterValueTypeCheckShort>The filter value does not match its data type</StiFilterValueTypeCheckShort>
-    <StiFilterVariableAsTextCheckLong>A filter of the '{0}' component compares with the '{1}' variable, but its data type is {2}, so the filter compares with the name as text, not with the value of the variable. Set the data type of the filter to Expression.</StiFilterVariableAsTextCheckLong>
+    <StiFilterVariableAsTextCheckLong>A filter of the '{0}' component compares with the '{1}' variable, but its data type is '{2}', so the filter compares with the name as text, not with the value of the variable. Set the data type of the filter to Expression.</StiFilterVariableAsTextCheckLong>
     <StiFilterVariableAsTextCheckShort>The filter takes a variable as text</StiFilterVariableAsTextCheckShort>
-    <StiFontGlyphsMissingCheckLong>The font '{0}' of the component '{1}' does not contain glyphs for the following characters: {2}. These characters will be shown as empty rectangles in a PDF file.</StiFontGlyphsMissingCheckLong>
+    <StiFontGlyphsMissingCheckLong>The font '{0}' of the component '{1}' does not contain glyphs for the following characters: '{2}'. These characters will be shown as empty rectangles in a PDF file.</StiFontGlyphsMissingCheckLong>
     <StiFontGlyphsMissingCheckShort>The font does not contain glyphs for the text</StiFontGlyphsMissingCheckShort>
     <StiFontMissingCheckLong>The font '{0}' specified for the component '{1}' is not found.</StiFontMissingCheckLong>
     <StiFontMissingCheckShort>The font is not found</StiFontMissingCheckShort>
@@ -132,11 +132,11 @@
     <StiGroupHeaderNotEqualToGroupFooterOnContainerLong>The number of GroupFooter does not correspond to the number of GroupHeader in the '{0}' container. Odd components will not be rendered.</StiGroupHeaderNotEqualToGroupFooterOnContainerLong>
     <StiGroupHeaderNotEqualToGroupFooterOnPageLong>The number of GroupFooter does not correspond to the number of GroupHeader on the '{0}' page. Odd components will not be rendered.</StiGroupHeaderNotEqualToGroupFooterOnPageLong>
     <StiGroupHeaderNotEqualToGroupFooterShort>Some components will not be rendered</StiGroupHeaderNotEqualToGroupFooterShort>
-    <StiGroupHeaderSummaryExpressionCheckLong>The Summary Expression for the group header {0} contains an aggregate function, but this function is set in a separate property. Report generation is not possible.</StiGroupHeaderSummaryExpressionCheckLong>
+    <StiGroupHeaderSummaryExpressionCheckLong>The Summary Expression for the group header '{0}' contains an aggregate function, but this function is set in a separate property. Report generation is not possible.</StiGroupHeaderSummaryExpressionCheckLong>
     <StiGroupHeaderSummaryExpressionCheckShort>Invalid function in expression</StiGroupHeaderSummaryExpressionCheckShort>
     <StiGrowToHeightOverlappingLong>The GrowToHeight property of the '{0}' component is set to true. When rendering a report, this component can overlap one or more underlying components.</StiGrowToHeightOverlappingLong>
     <StiGrowToHeightOverlappingShort>Components may overlap</StiGrowToHeightOverlappingShort>
-    <StiInsufficientTextHeightForOneLineCheckLong>The height of the text component {0} is too small, even for one line of text. This can cause issues with exporting to some formats, as well as with printing on the Web. It is recommended to increase the height or set the CanGrow property to true.</StiInsufficientTextHeightForOneLineCheckLong>
+    <StiInsufficientTextHeightForOneLineCheckLong>The height of the text component '{0}' is too small, even for one line of text. This can cause issues with exporting to some formats, as well as with printing on the Web. It is recommended to increase the height or set the CanGrow property to true.</StiInsufficientTextHeightForOneLineCheckLong>
     <StiInsufficientTextHeightForOneLineCheckShort>Insufficient height for one line</StiInsufficientTextHeightForOneLineCheckShort>
     <StiIsFirstPageIsLastPageDoublePassCheckLong>The IsFirstPage, IsFirstPageThrough, IsLastPage, IsLastPageThrough system variables provide incorrect results with one pass. It is required to set the NumberOfPass property to DoublePass.</StiIsFirstPageIsLastPageDoublePassCheckLong>
     <StiIsFirstPageIsLastPageDoublePassCheckShort>System variables which require double pass are used in the report</StiIsFirstPageIsLastPageDoublePassCheckShort>
@@ -158,7 +158,7 @@
     <StiNoNameComponentCheckShort>The component has no name</StiNoNameComponentCheckShort>
     <StiNoNamePageCheckLong>The name of the page with the '{0}' index is not specified. If the name of the page is not specified then the report engine will not compile the report.</StiNoNamePageCheckLong>
     <StiNoNamePageCheckShort>A page has no name</StiNoNamePageCheckShort>
-    <StiPageFooterOnlyLastPageCheckLong>Band {0} with the property PrintOn=OnlyLastPage creates unwanted gaps at the bottom of the page. We recommend replacing it with ReportSummary.</StiPageFooterOnlyLastPageCheckLong>
+    <StiPageFooterOnlyLastPageCheckLong>Band '{0}' with the property PrintOn=OnlyLastPage creates unwanted gaps at the bottom of the page. We recommend replacing it with ReportSummary.</StiPageFooterOnlyLastPageCheckLong>
     <StiPageFooterOnlyLastPageCheckShort>Probability of gaps appearing</StiPageFooterOnlyLastPageCheckShort>
     <StiPageLineAndDoublePassCheckLong>The system variable PageLine requires Double-Pass of the report engine.</StiPageLineAndDoublePassCheckLong>
     <StiPageLineAndDoublePassCheckShort>The PageLine requires Double-Pass</StiPageLineAndDoublePassCheckShort>
@@ -190,7 +190,7 @@
     <StiTextColorEqualToBackColorCheckShort>The TextBrush property is equal to the Brush property</StiTextColorEqualToBackColorCheckShort>
     <StiTextTextFormatCheckLong>The selected text format for the '{0}' component can't be applied, because the result of the expression is a text string.</StiTextTextFormatCheckLong>
     <StiTextTextFormatCheckShort>The format can't be applied</StiTextTextFormatCheckShort>
-    <StiTextTextFormatFieldCheckLong>The column used in the {0} component is not a date type. Changing the formatting to General is recommended to avoid slowing down the report and to ensure correct formatting.</StiTextTextFormatFieldCheckLong>
+    <StiTextTextFormatFieldCheckLong>The column used in the '{0}' component is not a date type. Changing the formatting to General is recommended to avoid slowing down the report and to ensure correct formatting.</StiTextTextFormatFieldCheckLong>
     <StiTextTextFormatFieldCheckShort>The selected format is not compatible with the data column type</StiTextTextFormatFieldCheckShort>
     <StiTotalPageCountDoublePassCheckLong>The TotalPageCount, TotalPageCountThrough system variables in scripts and conditions provide incorrect results when one pass. It is required to set the NumberOfPass property to DoublePass.</StiTotalPageCountDoublePassCheckLong>
     <StiUndefinedComponentCheckLong>Undefined '{0}' component is found in the report. The reporting tool cannot identify this component. Maybe this is a custom component. The report cannot be rendered!</StiUndefinedComponentCheckLong>
@@ -203,7 +203,7 @@
     <StiWidthHeightZeroComponentCheckShortHeight>The height of the '{0}' component is equal to 0</StiWidthHeightZeroComponentCheckShortHeight>
     <StiWidthHeightZeroComponentCheckShortWidth>The width of the '{0}' component is equal to 0</StiWidthHeightZeroComponentCheckShortWidth>
     <StiWidthHeightZeroComponentCheckShortWidthHeight>The height and width of the '{0}' component are equal to 0</StiWidthHeightZeroComponentCheckShortWidthHeight>
-    <StiWordWrapCanGrowTextDoesNotFitLong>If the WordWrap property is set to true, and the CanGrow property is set to false, then the text of the {0} component cannot be shown completely. It is recommended to set the CanGrow property to true.</StiWordWrapCanGrowTextDoesNotFitLong>
+    <StiWordWrapCanGrowTextDoesNotFitLong>If the WordWrap property is set to true, and the CanGrow property is set to false, then the text of the '{0}' component cannot be shown completely. It is recommended to set the CanGrow property to true.</StiWordWrapCanGrowTextDoesNotFitLong>
     <StiWordWrapCanGrowTextDoesNotFitShort>The text may not fit</StiWordWrapCanGrowTextDoesNotFitShort>
   </CheckComponent>
   <CheckConnection>
@@ -237,11 +237,11 @@
     <StiNoNameInSourceDataSourceCheckShort>NameInSource of the data source field is not filled</StiNoNameInSourceDataSourceCheckShort>
     <StiSqlParameterDuplicateCheckLong>The '{0}' data source has several parameters named '{1}'. The query cannot be executed.</StiSqlParameterDuplicateCheckLong>
     <StiSqlParameterDuplicateCheckShort>Duplicated SQL parameter</StiSqlParameterDuplicateCheckShort>
-    <StiSqlParameterNotFoundCheckLong>The query of the '{0}' data source uses the @{1} parameter, but the data source has no such parameter and the report has no variable with this name. The query fails when the report is rendered.</StiSqlParameterNotFoundCheckLong>
+    <StiSqlParameterNotFoundCheckLong>The query of the '{0}' data source uses the '@{1}' parameter, but the data source has no such parameter and the report has no variable with this name. The query fails when the report is rendered.</StiSqlParameterNotFoundCheckLong>
     <StiSqlParameterNotFoundCheckShort>The query uses an undefined parameter</StiSqlParameterNotFoundCheckShort>
     <StiSqlParameterVariableNotFoundCheckLong>The '{1}' parameter of the '{0}' data source takes its value from '{2}', but the report has no variable with this name. The query gets no value for the parameter.</StiSqlParameterVariableNotFoundCheckLong>
     <StiSqlParameterVariableNotFoundCheckShort>A parameter refers to a missing variable</StiSqlParameterVariableNotFoundCheckShort>
-    <StiSqlVariableNotAllowedCheckLong>The query of the '{0}' data source uses the @{1} parameter. The report has the '{1}' variable, but it is not allowed to be used as a SQL parameter, so its value is not passed to the query and the query fails.</StiSqlVariableNotAllowedCheckLong>
+    <StiSqlVariableNotAllowedCheckLong>The query of the '{0}' data source uses the '@{1}' parameter. The report has the '{1}' variable, but it is not allowed to be used as a SQL parameter, so its value is not passed to the query and the query fails.</StiSqlVariableNotAllowedCheckLong>
     <StiSqlVariableNotAllowedCheckShort>The variable is not allowed as a SQL parameter</StiSqlVariableNotAllowedCheckShort>
     <StiUndefinedDataSourceCheckLong>The undefined '{0}' data source is found in the report. The reporting tool cannot correctly process this type of data source! Maybe custom data sources are used in the report. This report cannot be rendered!</StiUndefinedDataSourceCheckLong>
     <StiUndefinedDataSourceCheckShort>Undefined Data Source</StiUndefinedDataSourceCheckShort>
@@ -259,7 +259,7 @@
     <StiValidSubscriptioRequiredCheckLong>Valid Subscription Required. Please update your subscription to use the fully functional version of Stimulsoft Designer.</StiValidSubscriptioRequiredCheckLong>
   </CheckLicense>
   <CheckPage>
-    <StiLostPointsOnPageCheckLong>Lost points are found on the '{0}' page: {1}. Points are invisible and used in the following primitives: vertical line, rectangle and rounded rectangle. If the point does not match any components, then it can be deleted.</StiLostPointsOnPageCheckLong>
+    <StiLostPointsOnPageCheckLong>Lost points are found on the '{0}' page: '{1}'. Points are invisible and used in the following primitives: vertical line, rectangle and rounded rectangle. If the point does not match any components, then it can be deleted.</StiLostPointsOnPageCheckLong>
     <StiLostPointsOnPageCheckShort>Lost points</StiLostPointsOnPageCheckShort>
     <StiOrientationPageCheckLongLandscape>The '{0}' page orientation does not correspond to the specified page size. Usually, for Landscape orientation, the page width should be greater than the page height. The width of this page is less than the height. This may cause problems when printing this page.</StiOrientationPageCheckLongLandscape>
     <StiOrientationPageCheckLongPortrait>The '{0}' page orientation does not correspond to the specified page size. Usually, for Portrait orientation, the page width should be less than the page height. The width of this page is greater than the height. This may cause problems when printing this page.</StiOrientationPageCheckLongPortrait>
@@ -288,9 +288,9 @@
     <StiDuplicatedNameInSourceInDataRelationReportCheckShort>Duplicates in relations</StiDuplicatedNameInSourceInDataRelationReportCheckShort>
     <StiDuplicatedReportName2CheckLong>The report name '{0}' is the same as the data source name.</StiDuplicatedReportName2CheckLong>
     <StiDuplicatedReportNameCheckLong>The report name '{0}' is the same as the component name.</StiDuplicatedReportNameCheckLong>
-    <StiFontNotEmbeddableCheckLong>The font file of the font '{0}' is not found, the font will not be embedded into a PDF file. The font is used in the components: {1}</StiFontNotEmbeddableCheckLong>
+    <StiFontNotEmbeddableCheckLong>The font file of the font '{0}' is not found, the font will not be embedded into a PDF file. The font is used in the components: '{1}'</StiFontNotEmbeddableCheckLong>
     <StiFontNotEmbeddableCheckShort>The font cannot be embedded into a PDF file</StiFontNotEmbeddableCheckShort>
-    <StiFontStyleNotAvailableCheckLong>The font '{0}' does not contain the '{1}' style, it will be emulated in the PDF export. The font is used in the components: {2}</StiFontStyleNotAvailableCheckLong>
+    <StiFontStyleNotAvailableCheckLong>The font '{0}' does not contain the '{1}' style, it will be emulated in the PDF export. The font is used in the components: '{2}'</StiFontStyleNotAvailableCheckLong>
     <StiFontStyleNotAvailableCheckShort>The font style is not available</StiFontStyleNotAvailableCheckShort>
     <StiMainPageMissingCheckLong>The report cannot be rendered because the main page cannot be determined. Check the page reference in SubReports and DrillDowns.</StiMainPageMissingCheckLong>
     <StiMainPageMissingCheckShort>The main page is missing</StiMainPageMissingCheckShort>
@@ -302,7 +302,7 @@
     <StiScriptExecutionErrorCheck3Long>The script execution error occurred in the '{1}' event of the '{2}' component.</StiScriptExecutionErrorCheck3Long>
     <StiScriptExecutionErrorCheckLong>The script execution error occurred.</StiScriptExecutionErrorCheckLong>
     <StiScriptExecutionErrorCheckShort>Script execution error</StiScriptExecutionErrorCheckShort>
-    <StiStyleNegativeBorderSizeCheckLong>The '{0}' style has a negative border size: {1}. A border size cannot be less than 0.</StiStyleNegativeBorderSizeCheckLong>
+    <StiStyleNegativeBorderSizeCheckLong>The '{0}' style has a negative border size: '{1}'. A border size cannot be less than 0.</StiStyleNegativeBorderSizeCheckLong>
     <StiStyleNegativeBorderSizeCheckShort>A negative border size in a style</StiStyleNegativeBorderSizeCheckShort>
   </CheckReport>
   <CheckVariable>
@@ -699,6 +699,7 @@
     <Font>A font of bar-code.</Font>
     <ForeColor>A bar-code color.</ForeColor>
     <GetBarCodeEvent>Occurs when getting the code of the bar-code.</GetBarCodeEvent>
+    <PixelSnapping>Snaps the bars of the bar code to the dots of the device, so that every bar of the same width prints with the same number of dots. 'Printing' snaps the bar code when the report is printed, 'Always' also on the screen and in exported pictures.</PixelSnapping>
     <ShowLabelText>A value that indicates whether this bar-code will show a label text or not.</ShowLabelText>
     <ShowQuietZones>A value which indicates whether this bar code will show quiet zones or not.</ShowQuietZones>
     <Zoom>A value by which to multiply the bar-code size.</Zoom>
@@ -1297,6 +1298,7 @@
     <RenderingEvent>Occurs when a data row is rendered.</RenderingEvent>
     <ResetDataSource>A value that indicates to reset the Data Source position to the beginning when preparing for rendering.</ResetDataSource>
     <RightToLeft>Horizontal column direction.</RightToLeft>
+    <SkipCells>Number of cells left empty at the start of the columns, for example the labels already used on a sheet. With the 'Down Then Across' direction, set 'Min Rows in Column' to the number of rows on a page.</SkipCells>
   </StiDataBand>
   <StiDatabase>
     <Alias>An alias of the database.</Alias>
@@ -2360,7 +2362,7 @@
     <InterpretationModeSwitchToBlocks>This report uses Interpretation mode. Functions with code will not work. We recommend switching to ScriptMode on Blocks.</InterpretationModeSwitchToBlocks>
     <StiScriptAtInterpretationCheckLong>The script in the user function '{0}' doesn't work in the interpretation mode.</StiScriptAtInterpretationCheckLong>
     <StiScriptAtInterpretationCheckShort>Script in Interpretation</StiScriptAtInterpretationCheckShort>
-    <StiUserFunctionLangScriptValueCheckLong>No script defined for {0} language in the user function '{1}'.</StiUserFunctionLangScriptValueCheckLong>
+    <StiUserFunctionLangScriptValueCheckLong>No script defined for '{0}' language in the user function '{1}'.</StiUserFunctionLangScriptValueCheckLong>
     <StiUserFunctionScriptValueCheckLong>No script specified for the current report programming language in the user function '{0}'.</StiUserFunctionScriptValueCheckLong>
     <StiUserFunctionScriptValueCheckShort>Script</StiUserFunctionScriptValueCheckShort>
   </StiUserFunction>

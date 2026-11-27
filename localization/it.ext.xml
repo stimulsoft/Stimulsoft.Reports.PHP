@@ -69,7 +69,7 @@
     <Zero>Zero</Zero>
   </CheckActions>
   <CheckComponent>
-    <StiAllowHtmlTagsInTextCheckLong>Nel testo vengono utilizzati tag HTML, ma la proprietà AllowHtmlTags è impostata su false. Il contenuto del componente {0} verrà stampato in modo errato.</StiAllowHtmlTagsInTextCheckLong>
+    <StiAllowHtmlTagsInTextCheckLong>Nel testo vengono utilizzati tag HTML, ma la proprietà AllowHtmlTags è impostata su false. Il contenuto del componente '{0}' verrà stampato in modo errato.</StiAllowHtmlTagsInTextCheckLong>
     <StiAllowHtmlTagsInTextCheckShort>La proprietà AllowHtmlTags non è impostata</StiAllowHtmlTagsInTextCheckShort>
     <StiCanBreakComponentInContainerCheckLong>La proprietà CanBreak del contenitore '{0}' è impostata su false. Alcuni componenti nidificati hanno la proprietà CanBreak impostata su true.</StiCanBreakComponentInContainerCheckLong>
     <StiCanBreakComponentInContainerCheckShort>La proprietà CanBreak del contenitore è impostata su false</StiCanBreakComponentInContainerCheckShort>
@@ -86,7 +86,7 @@
     <StiColumnsWidthGreaterPageWidthCheckShort>La larghezza totale delle colonne è maggiore della larghezza della pagina</StiColumnsWidthGreaterPageWidthCheckShort>
     <StiComponentBoundsAreOutOfBandLong>Il componente '{0}' è completamente o parzialmente fuori dalla banda. Questo componente non verrà stampato correttamente. Tuttavia, in alcuni casi, tale posizione del componente è accettabile. Inoltre può causare alcuni problemi durante l'esportazione del report in altri formati.</StiComponentBoundsAreOutOfBandLong>
     <StiComponentBoundsAreOutOfBandShort>Il componente è parzialmente fuori dalla banda</StiComponentBoundsAreOutOfBandShort>
-    <StiComponentExpressionCheckLong>L'espressione nella proprietà {0} di '{1}' non può essere valutata.</StiComponentExpressionCheckLong>
+    <StiComponentExpressionCheckLong>L'espressione nella proprietà '{0}' di '{1}' non può essere valutata.</StiComponentExpressionCheckLong>
     <StiComponentExpressionCheckShort>L'espressione non può essere valutata</StiComponentExpressionCheckShort>
     <StiComponentNameIsSystemVariableCheckLong>Il nome del componente '{0}' è in conflitto con il nome di una variabile di sistema. Le espressioni che utilizzano questa variabile di sistema non funzioneranno correttamente, poiché il riferimento verrà sostituito dal riferimento al componente.</StiComponentNameIsSystemVariableCheckLong>
     <StiComponentNameIsSystemVariableCheckShort>Il nome del componente è in conflitto con il nome di una variabile di sistema</StiComponentNameIsSystemVariableCheckShort>
@@ -111,7 +111,7 @@
     <StiEventsAtInterpretationCheckShort>Eventi in interpretazione</StiEventsAtInterpretationCheckShort>
     <StiExpressionElementCheckLong>L'espressione '{0}' nel componente '{1}' funziona in modo errato. Il seguente messaggio è stato ricevuto dal parser: '{2}'.</StiExpressionElementCheckLong>
     <StiExpressionElementCheckShort>Un'espressione funziona in modo errato</StiExpressionElementCheckShort>
-    <StiFilterAfterLoadingCheckLong>La banda dati '{0}' filtra le righe della fonte dati '{1}' in base alla variabile '{2}' dopo che tutte le righe sono state caricate dal database. Per una tabella grande, filtrare invece nella query: aggiungere alla query una condizione con il parametro @{2} e consentire l'uso della variabile come parametro SQL.</StiFilterAfterLoadingCheckLong>
+    <StiFilterAfterLoadingCheckLong>La banda dati '{0}' filtra le righe della fonte dati '{1}' in base alla variabile '{2}' dopo che tutte le righe sono state caricate dal database. Per una tabella grande, filtrare invece nella query: aggiungere alla query una condizione con il parametro '@{2}' e consentire l'uso della variabile come parametro SQL.</StiFilterAfterLoadingCheckLong>
     <StiFilterAfterLoadingCheckShort>Le righe vengono filtrate dopo il caricamento</StiFilterAfterLoadingCheckShort>
     <StiFilterCircularDependencyElementCheckLong>È stata trovata una dipendenza circolare del filtro nell'elemento '{0}'. Controllare la proprietà 'Parent Key' dell'elemento '{0}'!</StiFilterCircularDependencyElementCheckLong>
     <StiFilterCircularDependencyElementCheckShort>Dipendenza circolare del filtro</StiFilterCircularDependencyElementCheckShort>
@@ -119,11 +119,11 @@
     <StiFilterColumnNotFoundCheckShort>La colonna del filtro non è stata trovata</StiFilterColumnNotFoundCheckShort>
     <StiFilterValueCheckLong>Il valore del filtro di '{0}' non è specificato. Questo filtro non può essere elaborato.</StiFilterValueCheckLong>
     <StiFilterValueCheckShort>Il valore del filtro non è specificato</StiFilterValueCheckShort>
-    <StiFilterValueTypeCheckLong>Un filtro del componente '{0}' confronta con il valore '{1}', che non è un valore di tipo {2}. Il filtro confronta invece con un valore predefinito (0, la data corrente o false), quindi la banda mostra altre righe.</StiFilterValueTypeCheckLong>
+    <StiFilterValueTypeCheckLong>Un filtro del componente '{0}' confronta con il valore '{1}', che non è un valore di tipo '{2}'. Il filtro confronta invece con un valore predefinito (0, la data corrente o false), quindi la banda mostra altre righe.</StiFilterValueTypeCheckLong>
     <StiFilterValueTypeCheckShort>Il valore del filtro non corrisponde al suo tipo di dati</StiFilterValueTypeCheckShort>
-    <StiFilterVariableAsTextCheckLong>Un filtro del componente '{0}' confronta con la variabile '{1}', ma il suo tipo di dati è {2}, quindi il filtro confronta con il nome come testo e non con il valore della variabile. Impostare il tipo di dati del filtro su Expression.</StiFilterVariableAsTextCheckLong>
+    <StiFilterVariableAsTextCheckLong>Un filtro del componente '{0}' confronta con la variabile '{1}', ma il suo tipo di dati è '{2}', quindi il filtro confronta con il nome come testo e non con il valore della variabile. Impostare il tipo di dati del filtro su Expression.</StiFilterVariableAsTextCheckLong>
     <StiFilterVariableAsTextCheckShort>Il filtro considera una variabile come testo</StiFilterVariableAsTextCheckShort>
-    <StiFontGlyphsMissingCheckLong>Il font '{0}' del componente '{1}' non contiene i glifi per i seguenti caratteri: {2}. Questi caratteri verranno visualizzati come rettangoli vuoti in un file PDF.</StiFontGlyphsMissingCheckLong>
+    <StiFontGlyphsMissingCheckLong>Il font '{0}' del componente '{1}' non contiene i glifi per i seguenti caratteri: '{2}'. Questi caratteri verranno visualizzati come rettangoli vuoti in un file PDF.</StiFontGlyphsMissingCheckLong>
     <StiFontGlyphsMissingCheckShort>Il font non contiene i glifi per il testo</StiFontGlyphsMissingCheckShort>
     <StiFontMissingCheckLong>Il font '{0}' specificato per il componente '{1}' non è stato trovato.</StiFontMissingCheckLong>
     <StiFontMissingCheckShort>Il font non è stato trovato</StiFontMissingCheckShort>
@@ -132,11 +132,11 @@
     <StiGroupHeaderNotEqualToGroupFooterOnContainerLong>Il numero di GroupFooter non corrisponde al numero di GroupHeader nel contenitore '{0}'. I componenti spaiati non verranno elaborati.</StiGroupHeaderNotEqualToGroupFooterOnContainerLong>
     <StiGroupHeaderNotEqualToGroupFooterOnPageLong>Il numero di GroupFooter non corrisponde al numero di GroupHeader nella pagina '{0}'. I componenti spaiati non verranno elaborati.</StiGroupHeaderNotEqualToGroupFooterOnPageLong>
     <StiGroupHeaderNotEqualToGroupFooterShort>Alcuni componenti non verranno elaborati</StiGroupHeaderNotEqualToGroupFooterShort>
-    <StiGroupHeaderSummaryExpressionCheckLong>La Summary Expression per l'intestazione del gruppo {0} contiene una funzione di aggregazione, ma questa funzione è impostata in una proprietà separata. La generazione del report non è possibile.</StiGroupHeaderSummaryExpressionCheckLong>
+    <StiGroupHeaderSummaryExpressionCheckLong>La Summary Expression per l'intestazione del gruppo '{0}' contiene una funzione di aggregazione, ma questa funzione è impostata in una proprietà separata. La generazione del report non è possibile.</StiGroupHeaderSummaryExpressionCheckLong>
     <StiGroupHeaderSummaryExpressionCheckShort>Funzione non valida nell'espressione</StiGroupHeaderSummaryExpressionCheckShort>
     <StiGrowToHeightOverlappingLong>La proprietà GrowToHeight del componente '{0}' è impostata su true. Durante l'elaborazione del report, questo componente può sovrapporsi a uno o più componenti sottostanti.</StiGrowToHeightOverlappingLong>
     <StiGrowToHeightOverlappingShort>È possibile la sovrapposizione dei componenti</StiGrowToHeightOverlappingShort>
-    <StiInsufficientTextHeightForOneLineCheckLong>L'altezza del componente di testo {0} è troppo piccola, anche per una sola riga di testo. Ciò può causare problemi durante l'esportazione in alcuni formati, così come con la stampa sul Web. Si consiglia di aumentare l'altezza o impostare la proprietà CanGrow su true.</StiInsufficientTextHeightForOneLineCheckLong>
+    <StiInsufficientTextHeightForOneLineCheckLong>L'altezza del componente di testo '{0}' è troppo piccola, anche per una sola riga di testo. Ciò può causare problemi durante l'esportazione in alcuni formati, così come con la stampa sul Web. Si consiglia di aumentare l'altezza o impostare la proprietà CanGrow su true.</StiInsufficientTextHeightForOneLineCheckLong>
     <StiInsufficientTextHeightForOneLineCheckShort>Altezza insufficiente per una riga</StiInsufficientTextHeightForOneLineCheckShort>
     <StiIsFirstPageIsLastPageDoublePassCheckLong>Le variabili di sistema IsFirstPage, IsFirstPageThrough, IsLastPage, IsLastPageThrough forniscono risultati errati con un solo passaggio. È necessario impostare la proprietà NumberOfPass su DoublePass.</StiIsFirstPageIsLastPageDoublePassCheckLong>
     <StiIsFirstPageIsLastPageDoublePassCheckShort>Nel report vengono utilizzate variabili di sistema che richiedono il doppio passaggio</StiIsFirstPageIsLastPageDoublePassCheckShort>
@@ -158,7 +158,7 @@
     <StiNoNameComponentCheckShort>Il componente non ha nome</StiNoNameComponentCheckShort>
     <StiNoNamePageCheckLong>Il nome della pagina con indice '{0}' non è specificato. Se il nome della pagina non è specificato, il motore di report non compilerà il report.</StiNoNamePageCheckLong>
     <StiNoNamePageCheckShort>Una pagina non ha nome</StiNoNamePageCheckShort>
-    <StiPageFooterOnlyLastPageCheckLong>La banda {0} con la proprietà PrintOn=OnlyLastPage crea spazi vuoti indesiderati in fondo alla pagina. Si consiglia di sostituirla con ReportSummary.</StiPageFooterOnlyLastPageCheckLong>
+    <StiPageFooterOnlyLastPageCheckLong>La banda '{0}' con la proprietà PrintOn=OnlyLastPage crea spazi vuoti indesiderati in fondo alla pagina. Si consiglia di sostituirla con ReportSummary.</StiPageFooterOnlyLastPageCheckLong>
     <StiPageFooterOnlyLastPageCheckShort>Probabilità di comparsa di spazi vuoti</StiPageFooterOnlyLastPageCheckShort>
     <StiPageLineAndDoublePassCheckLong>La variabile di sistema PageLine richiede il doppio passaggio del motore di report.</StiPageLineAndDoublePassCheckLong>
     <StiPageLineAndDoublePassCheckShort>PageLine richiede il doppio passaggio</StiPageLineAndDoublePassCheckShort>
@@ -190,7 +190,7 @@
     <StiTextColorEqualToBackColorCheckShort>La proprietà TextBrush è uguale alla proprietà Brush</StiTextColorEqualToBackColorCheckShort>
     <StiTextTextFormatCheckLong>Il formato di testo selezionato per il componente '{0}' non può essere applicato, perché il risultato dell'espressione è una stringa di testo.</StiTextTextFormatCheckLong>
     <StiTextTextFormatCheckShort>Il formato non può essere applicato</StiTextTextFormatCheckShort>
-    <StiTextTextFormatFieldCheckLong>La colonna utilizzata nel componente {0} non è di tipo data. Si consiglia di cambiare la formattazione in General per evitare rallentamenti del report e garantire una formattazione corretta.</StiTextTextFormatFieldCheckLong>
+    <StiTextTextFormatFieldCheckLong>La colonna utilizzata nel componente '{0}' non è di tipo data. Si consiglia di cambiare la formattazione in General per evitare rallentamenti del report e garantire una formattazione corretta.</StiTextTextFormatFieldCheckLong>
     <StiTextTextFormatFieldCheckShort>Il formato selezionato non è compatibile con il tipo della colonna dati</StiTextTextFormatFieldCheckShort>
     <StiTotalPageCountDoublePassCheckLong>Le variabili di sistema TotalPageCount, TotalPageCountThrough negli script e nelle condizioni forniscono risultati errati con un solo passaggio. È necessario impostare la proprietà NumberOfPass su DoublePass.</StiTotalPageCountDoublePassCheckLong>
     <StiUndefinedComponentCheckLong>Nel report è stato trovato il componente non definito '{0}'. Il generatore di report non può identificare questo componente. Forse si tratta di un componente personalizzato. Il report non può essere elaborato!</StiUndefinedComponentCheckLong>
@@ -203,7 +203,7 @@
     <StiWidthHeightZeroComponentCheckShortHeight>L'altezza del componente '{0}' è uguale a 0</StiWidthHeightZeroComponentCheckShortHeight>
     <StiWidthHeightZeroComponentCheckShortWidth>La larghezza del componente '{0}' è uguale a 0</StiWidthHeightZeroComponentCheckShortWidth>
     <StiWidthHeightZeroComponentCheckShortWidthHeight>L'altezza e la larghezza del componente '{0}' sono uguali a 0</StiWidthHeightZeroComponentCheckShortWidthHeight>
-    <StiWordWrapCanGrowTextDoesNotFitLong>Se la proprietà WordWrap è impostata su true e la proprietà CanGrow è impostata su false, il testo del componente {0} non può essere visualizzato completamente. Si consiglia di impostare la proprietà CanGrow su true.</StiWordWrapCanGrowTextDoesNotFitLong>
+    <StiWordWrapCanGrowTextDoesNotFitLong>Se la proprietà WordWrap è impostata su true e la proprietà CanGrow è impostata su false, il testo del componente '{0}' non può essere visualizzato completamente. Si consiglia di impostare la proprietà CanGrow su true.</StiWordWrapCanGrowTextDoesNotFitLong>
     <StiWordWrapCanGrowTextDoesNotFitShort>Il testo potrebbe non entrare</StiWordWrapCanGrowTextDoesNotFitShort>
   </CheckComponent>
   <CheckConnection>
@@ -237,11 +237,11 @@
     <StiNoNameInSourceDataSourceCheckShort>Il campo NameInSource della sorgente dati non è compilato</StiNoNameInSourceDataSourceCheckShort>
     <StiSqlParameterDuplicateCheckLong>La fonte dati '{0}' ha più parametri con il nome '{1}'. La query non può essere eseguita.</StiSqlParameterDuplicateCheckLong>
     <StiSqlParameterDuplicateCheckShort>Parametro SQL duplicato</StiSqlParameterDuplicateCheckShort>
-    <StiSqlParameterNotFoundCheckLong>La query della fonte dati '{0}' usa il parametro @{1}, ma la fonte dati non ha questo parametro e il report non ha una variabile con questo nome. La query non riesce durante la generazione del report.</StiSqlParameterNotFoundCheckLong>
+    <StiSqlParameterNotFoundCheckLong>La query della fonte dati '{0}' usa il parametro '@{1}', ma la fonte dati non ha questo parametro e il report non ha una variabile con questo nome. La query non riesce durante la generazione del report.</StiSqlParameterNotFoundCheckLong>
     <StiSqlParameterNotFoundCheckShort>La query usa un parametro non definito</StiSqlParameterNotFoundCheckShort>
     <StiSqlParameterVariableNotFoundCheckLong>Il parametro '{1}' della fonte dati '{0}' prende il valore da '{2}', ma il report non ha una variabile con questo nome. La query non riceve alcun valore per il parametro.</StiSqlParameterVariableNotFoundCheckLong>
     <StiSqlParameterVariableNotFoundCheckShort>Un parametro fa riferimento a una variabile mancante</StiSqlParameterVariableNotFoundCheckShort>
-    <StiSqlVariableNotAllowedCheckLong>La query della fonte dati '{0}' usa il parametro @{1}. Il report ha la variabile '{1}', ma non è consentito usarla come parametro SQL, quindi il suo valore non viene passato alla query e la query non riesce.</StiSqlVariableNotAllowedCheckLong>
+    <StiSqlVariableNotAllowedCheckLong>La query della fonte dati '{0}' usa il parametro '@{1}'. Il report ha la variabile '{1}', ma non è consentito usarla come parametro SQL, quindi il suo valore non viene passato alla query e la query non riesce.</StiSqlVariableNotAllowedCheckLong>
     <StiSqlVariableNotAllowedCheckShort>Non è consentito usare la variabile come parametro SQL</StiSqlVariableNotAllowedCheckShort>
     <StiUndefinedDataSourceCheckLong>Nel report è stata trovata la sorgente dati non definita '{0}'. Il generatore di report non può elaborare correttamente questo tipo di sorgente dati! Forse nel report vengono utilizzate sorgenti dati personalizzate. Questo report non può essere elaborato!</StiUndefinedDataSourceCheckLong>
     <StiUndefinedDataSourceCheckShort>Sorgente dati non definita</StiUndefinedDataSourceCheckShort>
@@ -259,7 +259,7 @@
     <StiValidSubscriptioRequiredCheckLong>È richiesto un abbonamento valido. Aggiornare l'abbonamento per utilizzare la versione completamente funzionante di Stimulsoft Designer.</StiValidSubscriptioRequiredCheckLong>
   </CheckLicense>
   <CheckPage>
-    <StiLostPointsOnPageCheckLong>Sono stati trovati punti persi nella pagina '{0}': {1}. I punti sono invisibili e vengono utilizzati nelle seguenti primitive: linea verticale, rettangolo e rettangolo arrotondato. Se il punto non corrisponde ad alcun componente, può essere eliminato.</StiLostPointsOnPageCheckLong>
+    <StiLostPointsOnPageCheckLong>Sono stati trovati punti persi nella pagina '{0}': '{1}'. I punti sono invisibili e vengono utilizzati nelle seguenti primitive: linea verticale, rettangolo e rettangolo arrotondato. Se il punto non corrisponde ad alcun componente, può essere eliminato.</StiLostPointsOnPageCheckLong>
     <StiLostPointsOnPageCheckShort>Punti persi</StiLostPointsOnPageCheckShort>
     <StiOrientationPageCheckLongLandscape>L'orientamento della pagina '{0}' non corrisponde alla dimensione di pagina specificata. Di solito, per l'orientamento orizzontale, la larghezza della pagina dovrebbe essere maggiore dell'altezza. La larghezza di questa pagina è minore dell'altezza. Ciò può causare problemi durante la stampa di questa pagina.</StiOrientationPageCheckLongLandscape>
     <StiOrientationPageCheckLongPortrait>L'orientamento della pagina '{0}' non corrisponde alla dimensione di pagina specificata. Di solito, per l'orientamento verticale, la larghezza della pagina dovrebbe essere minore dell'altezza. La larghezza di questa pagina è maggiore dell'altezza. Ciò può causare problemi durante la stampa di questa pagina.</StiOrientationPageCheckLongPortrait>
@@ -288,9 +288,9 @@
     <StiDuplicatedNameInSourceInDataRelationReportCheckShort>Duplicati nelle relazioni</StiDuplicatedNameInSourceInDataRelationReportCheckShort>
     <StiDuplicatedReportName2CheckLong>Il nome del report '{0}' è uguale al nome della sorgente dati.</StiDuplicatedReportName2CheckLong>
     <StiDuplicatedReportNameCheckLong>Il nome del report '{0}' è uguale al nome del componente.</StiDuplicatedReportNameCheckLong>
-    <StiFontNotEmbeddableCheckLong>Il file del font '{0}' non è stato trovato, il font non verrà incorporato in un file PDF. Il font è utilizzato nei componenti: {1}</StiFontNotEmbeddableCheckLong>
+    <StiFontNotEmbeddableCheckLong>Il file del font '{0}' non è stato trovato, il font non verrà incorporato in un file PDF. Il font è utilizzato nei componenti: '{1}'</StiFontNotEmbeddableCheckLong>
     <StiFontNotEmbeddableCheckShort>Il font non può essere incorporato in un file PDF</StiFontNotEmbeddableCheckShort>
-    <StiFontStyleNotAvailableCheckLong>Il font '{0}' non contiene lo stile '{1}', che verrà emulato nell'esportazione PDF. Il font è utilizzato nei componenti: {2}</StiFontStyleNotAvailableCheckLong>
+    <StiFontStyleNotAvailableCheckLong>Il font '{0}' non contiene lo stile '{1}', che verrà emulato nell'esportazione PDF. Il font è utilizzato nei componenti: '{2}'</StiFontStyleNotAvailableCheckLong>
     <StiFontStyleNotAvailableCheckShort>Lo stile del font non è disponibile</StiFontStyleNotAvailableCheckShort>
     <StiMainPageMissingCheckLong>Il report non può essere elaborato perché la pagina principale non può essere determinata. Controllare il riferimento alla pagina nei SubReport e nei DrillDown.</StiMainPageMissingCheckLong>
     <StiMainPageMissingCheckShort>Manca la pagina principale</StiMainPageMissingCheckShort>
@@ -302,7 +302,7 @@
     <StiScriptExecutionErrorCheck3Long>Si è verificato un errore di esecuzione dello script nell'evento '{1}' del componente '{2}'.</StiScriptExecutionErrorCheck3Long>
     <StiScriptExecutionErrorCheckLong>Si è verificato un errore di esecuzione dello script.</StiScriptExecutionErrorCheckLong>
     <StiScriptExecutionErrorCheckShort>Errore di esecuzione dello script</StiScriptExecutionErrorCheckShort>
-    <StiStyleNegativeBorderSizeCheckLong>Lo stile '{0}' ha una dimensione del bordo negativa: {1}. La dimensione di un bordo non può essere inferiore a 0.</StiStyleNegativeBorderSizeCheckLong>
+    <StiStyleNegativeBorderSizeCheckLong>Lo stile '{0}' ha una dimensione del bordo negativa: '{1}'. La dimensione di un bordo non può essere inferiore a 0.</StiStyleNegativeBorderSizeCheckLong>
     <StiStyleNegativeBorderSizeCheckShort>Dimensione del bordo negativa in uno stile</StiStyleNegativeBorderSizeCheckShort>
   </CheckReport>
   <CheckVariable>
@@ -699,6 +699,7 @@
     <Font>Il carattere del codice a barre.</Font>
     <ForeColor>Il colore del codice a barre.</ForeColor>
     <GetBarCodeEvent>Si verifica quando viene richiesto il codice del codice a barre.</GetBarCodeEvent>
+    <PixelSnapping>Allinea le barre del codice a barre ai punti del dispositivo, in modo che ogni barra della stessa larghezza venga stampata con lo stesso numero di punti. 'In Stampa' allinea il codice a barre quando il report viene stampato, 'Sempre' anche sullo schermo e nelle immagini esportate.</PixelSnapping>
     <ShowLabelText>Un valore che indica se questo codice a barre mostrerà o meno il testo dell'etichetta.</ShowLabelText>
     <ShowQuietZones>Un valore che indica se questo codice a barre mostrerà o meno le zone di rispetto.</ShowQuietZones>
     <Zoom>Un valore per il quale moltiplicare le dimensioni del codice a barre.</Zoom>
@@ -1297,6 +1298,7 @@
     <RenderingEvent>Si verifica quando viene eseguito il rendering di una riga di dati.</RenderingEvent>
     <ResetDataSource>Un valore che indica di riportare all'inizio la posizione dell'origine dati durante la preparazione al rendering.</ResetDataSource>
     <RightToLeft>Direzione orizzontale delle colonne.</RightToLeft>
+    <SkipCells>Numero di celle lasciate vuote all'inizio delle colonne, ad esempio le etichette già usate di un foglio. Con la direzione 'In basso poi a destra', impostare 'Il numero minimo delle linee nella colonna' sul numero di righe di una pagina.</SkipCells>
   </StiDataBand>
   <StiDatabase>
     <Alias>Un alias del database.</Alias>
@@ -2360,7 +2362,7 @@
     <InterpretationModeSwitchToBlocks>Questo report utilizza la modalità di interpretazione. Le funzioni con codice non funzioneranno. Si consiglia di passare a ScriptMode su Blocks.</InterpretationModeSwitchToBlocks>
     <StiScriptAtInterpretationCheckLong>Lo script nella funzione utente '{0}' non funziona nella modalità di interpretazione.</StiScriptAtInterpretationCheckLong>
     <StiScriptAtInterpretationCheckShort>Script in interpretazione</StiScriptAtInterpretationCheckShort>
-    <StiUserFunctionLangScriptValueCheckLong>Nessuno script definito per il linguaggio {0} nella funzione utente '{1}'.</StiUserFunctionLangScriptValueCheckLong>
+    <StiUserFunctionLangScriptValueCheckLong>Nessuno script definito per il linguaggio '{0}' nella funzione utente '{1}'.</StiUserFunctionLangScriptValueCheckLong>
     <StiUserFunctionScriptValueCheckLong>Nessuno script specificato per il linguaggio di programmazione corrente del report nella funzione utente '{0}'.</StiUserFunctionScriptValueCheckLong>
     <StiUserFunctionScriptValueCheckShort>Script</StiUserFunctionScriptValueCheckShort>
   </StiUserFunction>

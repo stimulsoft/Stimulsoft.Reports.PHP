@@ -69,7 +69,7 @@
     <Zero>ゼロ</Zero>
   </CheckActions>
   <CheckComponent>
-    <StiAllowHtmlTagsInTextCheckLong>テキストにHTMLタグが使用されています。ただし、AllowHtmlTagsプロパティはfalseに設定されています。 {0}コンポーネントの内容が正しく印刷されません。</StiAllowHtmlTagsInTextCheckLong>
+    <StiAllowHtmlTagsInTextCheckLong>テキストにHTMLタグが使用されています。ただし、AllowHtmlTagsプロパティはfalseに設定されています。 '{0}'コンポーネントの内容が正しく印刷されません。</StiAllowHtmlTagsInTextCheckLong>
     <StiAllowHtmlTagsInTextCheckShort>AllowHtmlTagsプロパティが設定されていません。</StiAllowHtmlTagsInTextCheckShort>
     <StiCanBreakComponentInContainerCheckLong>'{0}'コンテナのCanBreakプロパティがfalseに設定されています。ネストされたコンポーネントの中には、CanBreakプロパティがtrueに設定されているものがあります。</StiCanBreakComponentInContainerCheckLong>
     <StiCanBreakComponentInContainerCheckShort>コンテナのCanBreakプロパティがfalseに設定されている</StiCanBreakComponentInContainerCheckShort>
@@ -86,7 +86,7 @@
     <StiColumnsWidthGreaterPageWidthCheckShort>合計列幅がページ幅より大きい</StiColumnsWidthGreaterPageWidthCheckShort>
     <StiComponentBoundsAreOutOfBandLong>'{0}'コンポーネントは完全にまたは部分的にバンドの外側にあります。このコンポーネントは正しく印刷されません。しかし、場合によっては、コンポーネントのそのような位置は許容可能です。また、レポートを他の形式にエクスポートする際にいくつかの問題が発生する可能性があります。</StiComponentBoundsAreOutOfBandLong>
     <StiComponentBoundsAreOutOfBandShort>コンポーネントが部分的にバンド外にあります</StiComponentBoundsAreOutOfBandShort>
-    <StiComponentExpressionCheckLong>'{1}'の{0}プロパティの式は評価できません。</StiComponentExpressionCheckLong>
+    <StiComponentExpressionCheckLong>'{1}'の'{0}'プロパティの式は評価できません。</StiComponentExpressionCheckLong>
     <StiComponentExpressionCheckShort>式を評価できません</StiComponentExpressionCheckShort>
     <StiComponentNameIsSystemVariableCheckLong>コンポーネント名 '{0}' がシステム変数名と競合しています。このシステム変数を使用する式は正しく機能しません。参照がコンポーネント参照に置き換えられるためです。</StiComponentNameIsSystemVariableCheckLong>
     <StiComponentNameIsSystemVariableCheckShort>コンポーネント名がシステム変数名と競合しています。</StiComponentNameIsSystemVariableCheckShort>
@@ -111,7 +111,7 @@
     <StiEventsAtInterpretationCheckShort>解析イベント</StiEventsAtInterpretationCheckShort>
     <StiExpressionElementCheckLong>'{1}'コンポーネントの式 '{0}'は正しく機能しません。 次のメッセージがパーサーから受信されました： '{2}'</StiExpressionElementCheckLong>
     <StiExpressionElementCheckShort>式が正しく機能しません</StiExpressionElementCheckShort>
-    <StiFilterAfterLoadingCheckLong>データバンド '{0}' は、データベースからすべての行を読み込んだ後に、データソース '{1}' の行を変数 '{2}' でフィルターしています。大きなテーブルでは、クエリでフィルターしてください。パラメーター @{2} を使う条件をクエリに追加し、変数を SQL パラメーターとして使用できるようにします。</StiFilterAfterLoadingCheckLong>
+    <StiFilterAfterLoadingCheckLong>データバンド '{0}' は、データベースからすべての行を読み込んだ後に、データソース '{1}' の行を変数 '{2}' でフィルターしています。大きなテーブルでは、クエリでフィルターしてください。パラメーター '@{2}' を使う条件をクエリに追加し、変数を SQL パラメーターとして使用できるようにします。</StiFilterAfterLoadingCheckLong>
     <StiFilterAfterLoadingCheckShort>行は読み込み後にフィルターされます</StiFilterAfterLoadingCheckShort>
     <StiFilterCircularDependencyElementCheckLong>フィルターの循環依存関係が、要素 '{0}'で見つかりました。 {0}要素の「親キー」プロパティを確認してください。</StiFilterCircularDependencyElementCheckLong>
     <StiFilterCircularDependencyElementCheckShort>円形フィルターの依存関係</StiFilterCircularDependencyElementCheckShort>
@@ -119,11 +119,11 @@
     <StiFilterColumnNotFoundCheckShort>フィルターの列が見つかりません</StiFilterColumnNotFoundCheckShort>
     <StiFilterValueCheckLong>'{0}'のフィルター値が指定されていません。 このフィルターは処理できません。</StiFilterValueCheckLong>
     <StiFilterValueCheckShort>フィルター値が指定されていません</StiFilterValueCheckShort>
-    <StiFilterValueTypeCheckLong>コンポーネント '{0}' のフィルターは値 '{1}' と比較しますが、これは {2} 型の値ではありません。代わりに既定値 (0、現在の日付、または false) と比較されるため、バンドには別の行が表示されます。</StiFilterValueTypeCheckLong>
+    <StiFilterValueTypeCheckLong>コンポーネント '{0}' のフィルターは値 '{1}' と比較しますが、これは '{2}' 型の値ではありません。代わりに既定値 (0、現在の日付、または false) と比較されるため、バンドには別の行が表示されます。</StiFilterValueTypeCheckLong>
     <StiFilterValueTypeCheckShort>フィルターの値がデータ型と一致しません</StiFilterValueTypeCheckShort>
-    <StiFilterVariableAsTextCheckLong>コンポーネント '{0}' のフィルターは変数 '{1}' と比較しますが、データ型が {2} のため、変数の値ではなく名前をテキストとして比較します。フィルターのデータ型を Expression に設定してください。</StiFilterVariableAsTextCheckLong>
+    <StiFilterVariableAsTextCheckLong>コンポーネント '{0}' のフィルターは変数 '{1}' と比較しますが、データ型が '{2}' のため、変数の値ではなく名前をテキストとして比較します。フィルターのデータ型を Expression に設定してください。</StiFilterVariableAsTextCheckLong>
     <StiFilterVariableAsTextCheckShort>フィルターが変数をテキストとして扱っています</StiFilterVariableAsTextCheckShort>
-    <StiFontGlyphsMissingCheckLong>コンポーネント '{1}' のフォント '{0}' には、次の文字のグリフが含まれていません: {2}。これらの文字はPDFファイルで空の四角形として表示されます。</StiFontGlyphsMissingCheckLong>
+    <StiFontGlyphsMissingCheckLong>コンポーネント '{1}' のフォント '{0}' には、次の文字のグリフが含まれていません: '{2}'。これらの文字はPDFファイルで空の四角形として表示されます。</StiFontGlyphsMissingCheckLong>
     <StiFontGlyphsMissingCheckShort>フォントにテキストのグリフが含まれていません</StiFontGlyphsMissingCheckShort>
     <StiFontMissingCheckLong>コンポーネント '{1}'に指定されたフォント '{0}'が見つかりません。</StiFontMissingCheckLong>
     <StiFontMissingCheckShort>フォントが見つかりません</StiFontMissingCheckShort>
@@ -132,11 +132,11 @@
     <StiGroupHeaderNotEqualToGroupFooterOnContainerLong>GroupFooterの数が '{0}'コンテナのGroupHeaderの数に対応していません。奇数のコンポーネントはレンダリングされません。</StiGroupHeaderNotEqualToGroupFooterOnContainerLong>
     <StiGroupHeaderNotEqualToGroupFooterOnPageLong>GroupFooterの数が '{0}'ページのGroupHeaderの数に対応していません。奇数成分はレンダリングされません。</StiGroupHeaderNotEqualToGroupFooterOnPageLong>
     <StiGroupHeaderNotEqualToGroupFooterShort>一部のコンポーネントはレンダリングされません。</StiGroupHeaderNotEqualToGroupFooterShort>
-    <StiGroupHeaderSummaryExpressionCheckLong>The SummaryExpression for the group header {0} contains an aggregate function, but this function is set in a separate property. Report generation is not possible.</StiGroupHeaderSummaryExpressionCheckLong>
+    <StiGroupHeaderSummaryExpressionCheckLong>The SummaryExpression for the group header '{0}' contains an aggregate function, but this function is set in a separate property. Report generation is not possible.</StiGroupHeaderSummaryExpressionCheckLong>
     <StiGroupHeaderSummaryExpressionCheckShort>Invalid function in expression</StiGroupHeaderSummaryExpressionCheckShort>
     <StiGrowToHeightOverlappingLong>'{0}'コンポーネントのGrowToHeightプロパティがtrueに設定されています。レポートをレンダリングするとき、このコンポーネントは1つまたは複数の基本コンポーネントと重なり合うことがあります。</StiGrowToHeightOverlappingLong>
     <StiGrowToHeightOverlappingShort>コンポーネントをオーバーラップさせることができます</StiGrowToHeightOverlappingShort>
-    <StiInsufficientTextHeightForOneLineCheckLong>The height of the text component {0} is too small, even for one line of text. This can cause issues with exporting to some formats, as well as with printing on the Web. It is recommended to increase the height or set the CanGrow property to true.</StiInsufficientTextHeightForOneLineCheckLong>
+    <StiInsufficientTextHeightForOneLineCheckLong>The height of the text component '{0}' is too small, even for one line of text. This can cause issues with exporting to some formats, as well as with printing on the Web. It is recommended to increase the height or set the CanGrow property to true.</StiInsufficientTextHeightForOneLineCheckLong>
     <StiInsufficientTextHeightForOneLineCheckShort>Insufficient Height for one line</StiInsufficientTextHeightForOneLineCheckShort>
     <StiIsFirstPageIsLastPageDoublePassCheckLong>IsFirstPage、IsFirstPageThrough、IsLastPage、IsLastPageThroughシステム変数は、1回通過すると不正な結果を返します。 NumberOfPassプロパティをDoublePassに設定する必要があります。</StiIsFirstPageIsLastPageDoublePassCheckLong>
     <StiIsFirstPageIsLastPageDoublePassCheckShort>ダブルパスが必要なシステム変数は、レポート</StiIsFirstPageIsLastPageDoublePassCheckShort>
@@ -158,7 +158,7 @@
     <StiNoNameComponentCheckShort>コンポーネントに名前がありません。</StiNoNameComponentCheckShort>
     <StiNoNamePageCheckLong>'{0}'インデックスを持つページの名前が指定されていません。ページの名前が指定されていない場合、レポートエンジンはレポートをコンパイルしません。</StiNoNamePageCheckLong>
     <StiNoNamePageCheckShort>ページに名前がありません。</StiNoNamePageCheckShort>
-    <StiPageFooterOnlyLastPageCheckLong>PrintOn=OnlyLastPage プロパティを持つバンド {0} により、ページ下部に不要な空白が発生します。ReportSummary への置き換えを推奨します。</StiPageFooterOnlyLastPageCheckLong>
+    <StiPageFooterOnlyLastPageCheckLong>PrintOn=OnlyLastPage プロパティを持つバンド '{0}' により、ページ下部に不要な空白が発生します。ReportSummary への置き換えを推奨します。</StiPageFooterOnlyLastPageCheckLong>
     <StiPageFooterOnlyLastPageCheckShort>空白が発生する可能性</StiPageFooterOnlyLastPageCheckShort>
     <StiPageLineAndDoublePassCheckLong>システム変数 PageLine を使用するには、レポートエンジンのダブルパスが必要です。</StiPageLineAndDoublePassCheckLong>
     <StiPageLineAndDoublePassCheckShort>PageLine を使用するにはダブルパスが必要です</StiPageLineAndDoublePassCheckShort>
@@ -237,11 +237,11 @@
     <StiNoNameInSourceDataSourceCheckShort>データソースフィールドのNameInSourceが満たされていない</StiNoNameInSourceDataSourceCheckShort>
     <StiSqlParameterDuplicateCheckLong>データソース '{0}' には '{1}' という名前のパラメーターが複数あります。クエリを実行できません。</StiSqlParameterDuplicateCheckLong>
     <StiSqlParameterDuplicateCheckShort>SQL パラメーターが重複しています</StiSqlParameterDuplicateCheckShort>
-    <StiSqlParameterNotFoundCheckLong>データソース '{0}' のクエリはパラメーター @{1} を使用していますが、データソースにはこのパラメーターがなく、レポートにもこの名前の変数がありません。レポートの作成時にクエリが失敗します。</StiSqlParameterNotFoundCheckLong>
+    <StiSqlParameterNotFoundCheckLong>データソース '{0}' のクエリはパラメーター '@{1}' を使用していますが、データソースにはこのパラメーターがなく、レポートにもこの名前の変数がありません。レポートの作成時にクエリが失敗します。</StiSqlParameterNotFoundCheckLong>
     <StiSqlParameterNotFoundCheckShort>クエリが未定義のパラメーターを使用しています</StiSqlParameterNotFoundCheckShort>
     <StiSqlParameterVariableNotFoundCheckLong>データソース '{0}' のパラメーター '{1}' は '{2}' から値を取得しますが、レポートにはこの名前の変数がありません。クエリはこのパラメーターの値を受け取りません。</StiSqlParameterVariableNotFoundCheckLong>
     <StiSqlParameterVariableNotFoundCheckShort>パラメーターが存在しない変数を参照しています</StiSqlParameterVariableNotFoundCheckShort>
-    <StiSqlVariableNotAllowedCheckLong>データソース '{0}' のクエリはパラメーター @{1} を使用しています。レポートには変数 '{1}' がありますが、SQL パラメーターとしての使用が許可されていないため、その値はクエリに渡されず、クエリが失敗します。</StiSqlVariableNotAllowedCheckLong>
+    <StiSqlVariableNotAllowedCheckLong>データソース '{0}' のクエリはパラメーター '@{1}' を使用しています。レポートには変数 '{1}' がありますが、SQL パラメーターとしての使用が許可されていないため、その値はクエリに渡されず、クエリが失敗します。</StiSqlVariableNotAllowedCheckLong>
     <StiSqlVariableNotAllowedCheckShort>変数は SQL パラメーターとして使用できません</StiSqlVariableNotAllowedCheckShort>
     <StiUndefinedDataSourceCheckLong>未定義の '{0}'データソースがレポートに見つかりました。レポートツールは、このような種類のデータソースを正しく処理できません。たぶん、カスタムデータソースがレポートで使用されることがあります。このレポートはレンダリングできません！</StiUndefinedDataSourceCheckLong>
     <StiUndefinedDataSourceCheckShort>未定義のデータソース</StiUndefinedDataSourceCheckShort>
@@ -288,9 +288,9 @@
     <StiDuplicatedNameInSourceInDataRelationReportCheckShort>リレーションで重複します。</StiDuplicatedNameInSourceInDataRelationReportCheckShort>
     <StiDuplicatedReportName2CheckLong>レポート名 '{0}'はデータソース名と同じです。</StiDuplicatedReportName2CheckLong>
     <StiDuplicatedReportNameCheckLong>レポート名 '{0}'はコンポーネント名と同じです。</StiDuplicatedReportNameCheckLong>
-    <StiFontNotEmbeddableCheckLong>フォント '{0}' のフォントファイルが見つからないため、フォントはPDFファイルに埋め込まれません。フォントは次のコンポーネントで使用されています: {1}</StiFontNotEmbeddableCheckLong>
+    <StiFontNotEmbeddableCheckLong>フォント '{0}' のフォントファイルが見つからないため、フォントはPDFファイルに埋め込まれません。フォントは次のコンポーネントで使用されています: '{1}'</StiFontNotEmbeddableCheckLong>
     <StiFontNotEmbeddableCheckShort>フォントをPDFファイルに埋め込むことができません</StiFontNotEmbeddableCheckShort>
-    <StiFontStyleNotAvailableCheckLong>フォント '{0}' には '{1}' スタイルが含まれていないため、PDFエクスポート時にエミュレートされます。フォントは次のコンポーネントで使用されています: {2}</StiFontStyleNotAvailableCheckLong>
+    <StiFontStyleNotAvailableCheckLong>フォント '{0}' には '{1}' スタイルが含まれていないため、PDFエクスポート時にエミュレートされます。フォントは次のコンポーネントで使用されています: '{2}'</StiFontStyleNotAvailableCheckLong>
     <StiFontStyleNotAvailableCheckShort>フォントスタイルが利用できません</StiFontStyleNotAvailableCheckShort>
     <StiMainPageMissingCheckLong>メインページを特定できないため、レポートをレンダリングできません。SubReports および DrillDowns のページ参照を確認してください。</StiMainPageMissingCheckLong>
     <StiMainPageMissingCheckShort>メインページがありません</StiMainPageMissingCheckShort>
@@ -302,7 +302,7 @@
     <StiScriptExecutionErrorCheck3Long>'{2}' コンポーネントの '{1}' イベントでスクリプト実行エラーが発生しました。</StiScriptExecutionErrorCheck3Long>
     <StiScriptExecutionErrorCheckLong>スクリプト実行エラーが発生しました。</StiScriptExecutionErrorCheckLong>
     <StiScriptExecutionErrorCheckShort>スクリプト実行エラー</StiScriptExecutionErrorCheckShort>
-    <StiStyleNegativeBorderSizeCheckLong>スタイル '{0}' の境界線サイズが負の値です: {1}。境界線のサイズは 0 未満にできません。</StiStyleNegativeBorderSizeCheckLong>
+    <StiStyleNegativeBorderSizeCheckLong>スタイル '{0}' の境界線サイズが負の値です: '{1}'。境界線のサイズは 0 未満にできません。</StiStyleNegativeBorderSizeCheckLong>
     <StiStyleNegativeBorderSizeCheckShort>スタイルの境界線サイズが負の値です</StiStyleNegativeBorderSizeCheckShort>
   </CheckReport>
   <CheckVariable>
@@ -700,6 +700,7 @@
     <Font>バーコードのフォント</Font>
     <ForeColor>バーコードの色</ForeColor>
     <GetBarCodeEvent>バーコードのコードを取得するときに発生</GetBarCodeEvent>
+    <PixelSnapping>バーコードのバーをデバイスのドットに合わせ、同じ幅のバーが同じドット数で印刷されるようにします。「印刷時」はレポートの印刷時に合わせ、「常に」は画面とエクスポートした画像でも合わせます。</PixelSnapping>
     <ShowLabelText>このバーコードがラベルテキストを表示するかどうかを示す値</ShowLabelText>
     <ShowQuietZones>このバーコードが静かなゾーンまたはいいえを表示することを示す値</ShowQuietZones>
     <Zoom>バーコードサイズを掛ける値</Zoom>
@@ -1299,6 +1300,7 @@
     <RenderingEvent>データ行のレンダリング時に発生</RenderingEvent>
     <ResetDataSource>レンダリングの準備を開始するときにデータソースの位置をリセットすることを示す値</ResetDataSource>
     <RightToLeft>水平方向の列方向</RightToLeft>
+    <SkipCells>列の先頭で空のままにするセルの数です（例: シートで使用済みのラベル）。方向が「ダウン・アロス」の場合は、「列の最小行」をページの行数に設定してください。</SkipCells>
   </StiDataBand>
   <StiDatabase>
     <Alias>データベースのエイリアス</Alias>
@@ -2371,7 +2373,7 @@
     <InterpretationModeSwitchToBlocks>このレポートは解釈モードを使用しています。コードを含む関数は機能しません。ブロックでスクリプトモードに切り替えることをお勧めします。</InterpretationModeSwitchToBlocks>
     <StiScriptAtInterpretationCheckLong>カスタム関数'{0}' のスクリプトは、解釈モードでは動作しません。</StiScriptAtInterpretationCheckLong>
     <StiScriptAtInterpretationCheckShort>解釈スクリプト</StiScriptAtInterpretationCheckShort>
-    <StiUserFunctionLangScriptValueCheckLong>ユーザーファンクション「{1}」において、{0}言語のスクリプトが定義されていません。</StiUserFunctionLangScriptValueCheckLong>
+    <StiUserFunctionLangScriptValueCheckLong>ユーザーファンクション'{1}'において、'{0}'言語のスクリプトが定義されていません。</StiUserFunctionLangScriptValueCheckLong>
     <StiUserFunctionScriptValueCheckLong>ユーザーファンクション「{0}」において、現在のレポートプログラミング言語のスクリプトが指定されていません。</StiUserFunctionScriptValueCheckLong>
     <StiUserFunctionScriptValueCheckShort>スクリプト</StiUserFunctionScriptValueCheckShort>
   </StiUserFunction>
