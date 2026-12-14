@@ -2078,7 +2078,7 @@
     <LineMarker>Impostazioni del marcatore di linea.</LineMarker>
     <LineStyle>Uno stile di linea della serie.</LineStyle>
     <LineWidth>Larghezza della linea della serie.</LineWidth>
-    <ListOfArguments>Un'espressione per riempire un elenco di argomenti.  Esempio: 1;2;3</ListOfArguments>
+    <ListOfArguments>Un'espressione per riempire un elenco di argomenti. Esempio: 1;2;3</ListOfArguments>
     <ListOfValues>Un'espressione per riempire un elenco di valori. Esempio: 1;2;3</ListOfValues>
     <ListOfWeights>Un'espressione per riempire un elenco di valori. Esempio: 1;2;3</ListOfWeights>
     <Marker>Impostazioni del marcatore.</Marker>
